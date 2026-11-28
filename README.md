@@ -6,7 +6,6 @@
 film it, and your own PC returns a to-scale 3D copy. You get its flat faces,
 widths and heights, each with a ± value.
 
-> *Picture to come: a phone filming a small black plastic part on the printed mat.*
 
 <img src="docs/images/result-screen.png" width="320" alt="Result screen on the phone: the 3D copy coloured by certainty above the list of measurements">
 
