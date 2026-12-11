@@ -158,5 +158,4 @@ licence; versions already released under Apache-2.0 remain so.
 ## Author
 
 Phone2CAD is an independent project by Tarik Ljouad, founder of
-[Einfaktor UG (haftungsbeschränkt)](https://einfaktor.com). It is not an
-Einfaktor product.
+[Einfaktor UG (haftungsbeschränkt)](https://einfaktor.com).
