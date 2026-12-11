@@ -154,3 +154,9 @@ under the same Apache-2.0 licence. Attribution notices are in
 The Phone2CAD name and logo are not licensed under Apache-2.0; forks must use a
 different name. Future major versions may be released under a different
 licence; versions already released under Apache-2.0 remain so.
+
+## Author
+
+Phone2CAD is an independent project by Tarik Ljouad, founder of
+[Einfaktor UG (haftungsbeschränkt)](https://einfaktor.com). It is not an
+Einfaktor product.
